@@ -1,12 +1,10 @@
 <h1 align="center">Hi, I'm Zayd 👋</h1>
 
 <p align="center">
-  Computer science student exploring <b>AI &amp; Machine Learning</b><br/>
-  Microsoft Learn Student Ambassador (Associate)
+  Computer science student exploring <b>AI &amp; Machine Learning</b>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Microsoft-Student%20Ambassador-0078D4?style=flat&logo=microsoft&logoColor=white" alt="Microsoft Learn Student Ambassador"/>
   <img src="https://img.shields.io/badge/Focus-AI%20%2F%20ML-8A2BE2?style=flat" alt="Focus: AI / ML"/>
 </p>
 
@@ -16,7 +14,6 @@
 
 - Learning machine learning fundamentals and applying them in small projects
 - Building **Priorly**, an AI-powered priority planner
-- Sharing what I learn through the Microsoft Learn Student Ambassadors community
 
 ### 🛠️ Tools I work with
 
