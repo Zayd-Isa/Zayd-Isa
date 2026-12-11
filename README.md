@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Zayd 👋</h1>
+<h1 align="center">Hi, I'm Zayd Isa 👋</h1>
 
 <p align="center">
   <b>AI/ML Engineer</b> · Founder of <b>Priorly</b><br/>
