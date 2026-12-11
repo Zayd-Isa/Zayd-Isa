@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Zayd Isa 👋</h1>
+<h1 align="center">Hi, I'm Zayd Isa</h1>
 
 <p align="center">
   <b>AI/ML Engineer</b> · Founder of <b>Priorly</b><br/>
@@ -11,12 +11,12 @@
 
 ---
 
-### 🌱 Right now
+### Right now
 
 - Learning machine learning fundamentals and applying them in small projects
 - Building **Priorly**, an AI-powered priority planner
 
-### 🛠️ Tools I work with
+### Tools I work with
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
@@ -30,10 +30,10 @@
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
 </p>
 
-### 🚧 Working on
+### Projects
+
+**[resume-match-scorer](https://github.com/Zayd-Isa/resume-match-scorer)**: paste in a resume and a job post and it gives you a match score, the skills you're missing and the requirements your resume doesn't really cover. Uses MiniLM sentence embeddings so it matches on meaning, not just keywords. Python, PyTorch, Transformers, Gradio.
+
+### Working on
 
 **Priorly**: an AI-powered priority planner built on the Eisenhower matrix. It sorts your tasks into *do, schedule, delegate, drop* so you can focus on what matters. *(In progress, private for now.)*
-
----
-
-<p align="center"><i>Always happy to connect, learn and collaborate.</i></p>
