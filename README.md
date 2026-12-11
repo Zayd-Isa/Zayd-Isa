@@ -1,7 +1,8 @@
 <h1 align="center">Hi, I'm Zayd 👋</h1>
 
 <p align="center">
-  Computer science student exploring <b>AI &amp; Machine Learning</b>
+  <b>AI/ML Engineer</b> · Founder of <b>Priorly</b><br/>
+  Building AI products that think ahead
 </p>
 
 <p align="center">
