@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Zayd Isa, AI/ML Engineer and Founder of Priorly">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0b10"/>
+      <stop offset="1" stop-color="#10131f"/>
+    </linearGradient>
+    <radialGradient id="glowV" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.6" stop-color="#e9e4ff"/>
+      <stop offset="1" stop-color="#b9a6ff"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#a78bfa" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.05"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="320" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+    <ellipse cx="260" cy="10" rx="420" ry="220" fill="url(#glowV)">
+      <animate attributeName="opacity" values="0.75;1;0.75" dur="7s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="1020" cy="330" rx="420" ry="220" fill="url(#glowB)">
+      <animate attributeName="opacity" values="1;0.7;1" dur="7s" repeatCount="indefinite"/>
+    </ellipse>
+    <!-- light sweeping along the top edge -->
+    <rect x="-300" y="0" width="300" height="1.5" fill="url(#edge)">
+      <animate attributeName="x" values="-300;1200" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <!-- identity -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="80" y="104" font-size="14" font-weight="600" letter-spacing="3.5" fill="#a78bfa">AI / ML ENGINEER</text>
+    <text x="78" y="180" font-size="74" font-weight="700" letter-spacing="-1.5" fill="url(#name)">Zayd Isa</text>
+    <text x="80" y="224" font-size="21" fill="#a3a9bd">Founder of <tspan fill="#ffffff" font-weight="600">Priorly</tspan> · building AI products that think ahead</text>
+  </g>
+  <g font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="14" fill="#6b7189">
+    <text x="80" y="268">&gt; sorting what matters</text>
+    <rect x="270" y="256" width="8" height="15" fill="#a78bfa">
+      <animate attributeName="opacity" values="1;0" dur="1.1s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Priorly matrix -->
+  <g font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11" letter-spacing="2" fill="#7d8399">
+    <rect x="830" y="60" width="140" height="96" rx="12" fill="#a78bfa" fill-opacity="0.06" stroke="#a78bfa" stroke-opacity="0.5">
+      <animate attributeName="stroke-opacity" values="0.25;0.7;0.25" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="982" y="60" width="140" height="96" rx="12" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.09"/>
+    <rect x="830" y="168" width="140" height="96" rx="12" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.09"/>
+    <rect x="982" y="168" width="140" height="96" rx="12" fill="#ffffff" fill-opacity="0.015" stroke="#ffffff" stroke-opacity="0.06"/>
+    <text x="846" y="84" fill="#c4b5fd">DO</text>
+    <text x="998" y="84">SCHEDULE</text>
+    <text x="846" y="192">DELEGATE</text>
+    <text x="998" y="192" fill-opacity="0.6">DROP</text>
+  </g>
+
+  <!-- inbox point -->
+  <circle cx="790" cy="162" r="5" fill="none" stroke="#ffffff" stroke-opacity="0.25"/>
+
+  <!-- tasks flowing into their quadrant -->
+  <g>
+    <circle r="5" cx="790" cy="162" fill="#a78bfa" opacity="0">
+      <animate attributeName="cx" dur="9s" repeatCount="indefinite" keyTimes="0;0.05;0.09;0.23;0.9;1" values="790;790;790;878;878;878" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.4 0 .2 1;0 0 1 1;0 0 1 1"/>
+      <animate attributeName="cy" dur="9s" repeatCount="indefinite" keyTimes="0;0.05;0.09;0.23;0.9;1" values="162;162;162;118;118;118" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.4 0 .2 1;0 0 1 1;0 0 1 1"/>
+      <animate attributeName="opacity" dur="9s" repeatCount="indefinite" keyTimes="0;0.05;0.09;0.23;0.9;1" values="0;0;1;1;1;0"/>
+    </circle>
+    <circle r="5" cx="790" cy="162" fill="#60a5fa" opacity="0">
+      <animate attributeName="cx" dur="9s" repeatCount="indefinite" keyTimes="0;0.15;0.19;0.33;0.9;1" values="790;790;790;1040;1040;1040" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.4 0 .2 1;0 0 1 1;0 0 1 1"/>
+      <animate attributeName="cy" dur="9s" repeatCount="indefinite" keyTimes="0;0.15;0.19;0.33;0.9;1" values="162;162;162;116;116;116" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.4 0 .2 1;0 0 1 1;0 0 1 1"/>
+      <animate attributeName="opacity" dur="9s" repeatCount="indefinite" keyTimes="0;0.15;0.19;0.33;0.9;1" values="0;0;1;1;1;0"/>
+    </circle>
+    <circle r="5" cx="790" cy="162" fill="#a78bfa" opacity="0">
+      <animate attributeName="cx" dur="9s" repeatCount="indefinite" keyTimes="0;0.25;0.29;0.43;0.9;1" values="790;790;790;918;918;918" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.4 0 .2 1;0 0 1 1;0 0 1 1"/>
+      <animate attributeName="cy" dur="9s" repeatCount="indefinite" keyTimes="0;0.25;0.29;0.43;0.9;1" values="162;162;162;130;130;130" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.4 0 .2 1;0 0 1 1;0 0 1 1"/>
+      <animate attributeName="opacity" dur="9s" repeatCount="indefinite" keyTimes="0;0.25;0.29;0.43;0.9;1" values="0;0;1;1;1;0"/>
+    </circle>
+    <circle r="5" cx="790" cy="162" fill="#94a3b8" opacity="0">
+      <animate attributeName="cx" dur="9s" repeatCount="indefinite" keyTimes="0;0.35;0.39;0.53;0.9;1" values="790;790;790;890;890;890" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.4 0 .2 1;0 0 1 1;0 0 1 1"/>
+      <animate attributeName="cy" dur="9s" repeatCount="indefinite" keyTimes="0;0.35;0.39;0.53;0.9;1" values="162;162;162;230;230;230" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.4 0 .2 1;0 0 1 1;0 0 1 1"/>
+      <animate attributeName="opacity" dur="9s" repeatCount="indefinite" keyTimes="0;0.35;0.39;0.53;0.9;1" values="0;0;1;1;1;0"/>
+    </circle>
+    <circle r="5" cx="790" cy="162" fill="#60a5fa" opacity="0">
+      <animate attributeName="cx" dur="9s" repeatCount="indefinite" keyTimes="0;0.45;0.49;0.63;0.9;1" values="790;790;790;1078;1078;1078" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.4 0 .2 1;0 0 1 1;0 0 1 1"/>
+      <animate attributeName="cy" dur="9s" repeatCount="indefinite" keyTimes="0;0.45;0.49;0.63;0.9;1" values="162;162;162;130;130;130" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.4 0 .2 1;0 0 1 1;0 0 1 1"/>
+      <animate attributeName="opacity" dur="9s" repeatCount="indefinite" keyTimes="0;0.45;0.49;0.63;0.9;1" values="0;0;1;1;1;0"/>
+    </circle>
+    <circle r="5" cx="790" cy="162" fill="#475569" opacity="0">
+      <animate attributeName="cx" dur="9s" repeatCount="indefinite" keyTimes="0;0.55;0.59;0.73;0.9;1" values="790;790;790;1050;1050;1050" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.4 0 .2 1;0 0 1 1;0 0 1 1"/>
+      <animate attributeName="cy" dur="9s" repeatCount="indefinite" keyTimes="0;0.55;0.59;0.73;0.9;1" values="162;162;162;228;228;228" calcMode="spline" keySplines="0 0 1 1;0 0 1 1;.4 0 .2 1;0 0 1 1;0 0 1 1"/>
+      <animate attributeName="opacity" dur="9s" repeatCount="indefinite" keyTimes="0;0.55;0.59;0.73;0.9;1" values="0;0;1;1;1;0"/>
+    </circle>
+  </g>
+</svg>

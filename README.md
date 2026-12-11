@@ -1,15 +1,6 @@
-<h1 align="center">Hi, I'm Zayd Isa</h1>
-
 <p align="center">
-  <b>AI/ML Engineer</b> · Founder of <b>Priorly</b><br/>
-  Building AI products that think ahead
+  <img src="./assets/banner.svg" width="100%" alt="Zayd Isa, AI/ML Engineer and Founder of Priorly. Building AI products that think ahead."/>
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-AI%20%2F%20ML-8A2BE2?style=flat" alt="Focus: AI / ML"/>
-</p>
-
----
 
 ### Right now
 
