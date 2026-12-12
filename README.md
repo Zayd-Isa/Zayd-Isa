@@ -25,6 +25,10 @@
 
 **[resume-match-scorer](https://github.com/Zayd-Isa/resume-match-scorer)**: paste in a resume and a job post and it gives you a match score, the skills you're missing and the requirements your resume doesn't really cover. Uses MiniLM sentence embeddings so it matches on meaning, not just keywords. Python, PyTorch, Transformers, Gradio.
 
+### Open source
+
+**[Gradio](https://github.com/gradio-app/gradio)**: found and reported two forward-compatibility bugs while testing resume-match-scorer against the latest library versions, each with a minimal reproduction and a tested fix: Python 3.16 ([#14141](https://github.com/gradio-app/gradio/issues/14141)) and pandas 4 ([#14142](https://github.com/gradio-app/gradio/issues/14142)).
+
 ### Working on
 
 **Priorly**: an AI-powered priority planner built on the Eisenhower matrix. It sorts your tasks into *do, schedule, delegate, drop* so you can focus on what matters. *(In progress, private for now.)*
